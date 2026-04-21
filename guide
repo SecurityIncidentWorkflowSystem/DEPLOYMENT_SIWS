@@ -1,0 +1,42 @@
+New!
+Click to edit
+🚀 Deployment - SIWS (Security Incident Workflow System)
+
+
+🧭 Deployment Method Used
+
+Deployed using Microsoft Azure App Service via Visual Studio Publish
+
+🔧 Step-by-Step Deployment
+✅ Step 1: Open Project
+Open the SIWS project in Visual Studio
+✅ Step 2: Start Publishing
+Right-click on the project in Solution Explorer
+Click on Publish
+✅ Step 3: Choose Target
+Select:
+Azure
+Azure App Service (Windows)
+✅ Step 4: Create App Service
+Click Create New
+Fill in details:
+Name: SIWS (unique)
+Subscription: Azure for Students
+Resource Group: siws-group
+Hosting Plan: Free Tier (F1)
+Click Create
+✅ Step 5: Select Deployment Type
+Choose:
+Publish (generates pubxml file)
+✅ Step 6: Deploy Application
+Click Publish
+Visual Studio will:
+Build the project
+Upload files to Azure
+Deploy the application
+✅ Step 7: Access the Website
+Click Navigate after deployment
+OR open manually.
+
+
+
